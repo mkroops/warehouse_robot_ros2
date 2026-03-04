@@ -1,1 +1,0 @@
-/home/manigandan/ros2_ws/build/warehouse_worlds/ament_cmake_core/warehouse_worldsConfig-version.cmake

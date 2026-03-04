@@ -1,1 +1,0 @@
-/home/manigandan/ros2_ws/build/warehouse_robot_description/ament_cmake_core/warehouse_robot_descriptionConfig.cmake

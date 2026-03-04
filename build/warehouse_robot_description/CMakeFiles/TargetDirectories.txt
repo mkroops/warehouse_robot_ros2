@@ -1,9 +1,0 @@
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/uninstall.dir
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/warehouse_robot_description_uninstall.dir
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/test.dir
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/edit_cache.dir
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/rebuild_cache.dir
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/list_install_components.dir
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/install.dir
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/install/local.dir
-/home/manigandan/ros2_ws/build/warehouse_robot_description/CMakeFiles/install/strip.dir

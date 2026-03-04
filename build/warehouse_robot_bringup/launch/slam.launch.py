@@ -1,1 +1,0 @@
-/home/manigandan/ros2_ws/src/warehouse_robot_bringup/launch/slam.launch.py

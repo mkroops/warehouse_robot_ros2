@@ -1,8 +1,0 @@
-Metadata-Version: 2.1
-Name: warehouse_robot_bringup
-Version: 0.0.0
-Summary: Warehouse robot bringup
-Maintainer: manigandan
-Maintainer-email: efmsival@hyster-yale.com
-License: TODO
-Requires-Dist: setuptools
