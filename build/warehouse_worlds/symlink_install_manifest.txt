@@ -1,0 +1,16 @@
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/worlds/warehouse.world
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/ament_index/resource_index/package_run_dependencies/warehouse_worlds
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/ament_index/resource_index/parent_prefix_path/warehouse_worlds
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/environment/ament_prefix_path.sh
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/environment/ament_prefix_path.dsv
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/environment/path.sh
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/environment/path.dsv
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/local_setup.bash
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/local_setup.sh
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/local_setup.zsh
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/local_setup.dsv
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/package.dsv
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/ament_index/resource_index/packages/warehouse_worlds
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/cmake/warehouse_worldsConfig.cmake
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/cmake/warehouse_worldsConfig-version.cmake
+/home/manigandan/ros2_ws/install/warehouse_worlds/share/warehouse_worlds/package.xml

@@ -1,0 +1,32 @@
+[0.800s] Invoking command in '/home/manigandan/ros2_ws/build/warehouse_robot_bringup': PYTHONPATH=/home/manigandan/ros2_ws/build/warehouse_robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manigandan/ros2_ws/install/warehouse_robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/manigandan/ros2_ws/build/warehouse_robot_bringup/build --no-deps symlink_data --force
+[0.985s] running develop
+[0.985s] /home/manigandan/.local/lib/python3.10/site-packages/setuptools/command/develop.py:42: EasyInstallDeprecationWarning: easy_install command is deprecated.
+[0.985s] !!
+[0.985s] 
+[0.985s]         ********************************************************************************
+[0.985s]         Please avoid running ``setup.py`` and ``easy_install``.
+[0.985s]         Instead, use pypa/build, pypa/installer or other
+[0.985s]         standards-based tools.
+[0.985s] 
+[0.985s]         See https://github.com/pypa/setuptools/issues/917 for details.
+[0.986s]         ********************************************************************************
+[0.986s] 
+[0.986s] !!
+[0.986s]   easy_install.initialize_options(self)
+[1.095s] running egg_info
+[1.103s] writing warehouse_robot_bringup.egg-info/PKG-INFO
+[1.103s] writing dependency_links to warehouse_robot_bringup.egg-info/dependency_links.txt
+[1.103s] writing requirements to warehouse_robot_bringup.egg-info/requires.txt
+[1.103s] writing top-level names to warehouse_robot_bringup.egg-info/top_level.txt
+[1.118s] reading manifest file 'warehouse_robot_bringup.egg-info/SOURCES.txt'
+[1.120s] writing manifest file 'warehouse_robot_bringup.egg-info/SOURCES.txt'
+[1.128s] running build_ext
+[1.128s] Creating /home/manigandan/ros2_ws/install/warehouse_robot_bringup/lib/python3.10/site-packages/warehouse-robot-bringup.egg-link (link to .)
+[1.128s] 
+[1.129s] Installed /home/manigandan/ros2_ws/build/warehouse_robot_bringup
+[1.129s] running symlink_data
+[1.129s] symbolically linking /home/manigandan/ros2_ws/build/warehouse_robot_bringup/resource/warehouse_robot_bringup -> /home/manigandan/ros2_ws/install/warehouse_robot_bringup/share/ament_index/resource_index/packages
+[1.129s] symbolically linking /home/manigandan/ros2_ws/build/warehouse_robot_bringup/package.xml -> /home/manigandan/ros2_ws/install/warehouse_robot_bringup/share/warehouse_robot_bringup
+[1.129s] symbolically linking /home/manigandan/ros2_ws/build/warehouse_robot_bringup/launch/sim.launch.py -> /home/manigandan/ros2_ws/install/warehouse_robot_bringup/share/warehouse_robot_bringup/launch
+[1.129s] error: [Errno 2] No such file or directory: '/home/manigandan/ros2_ws/install/warehouse_robot_bringup/share/warehouse_robot_bringup/launch/slam.launch.py'
+[1.146s] Invoked command in '/home/manigandan/ros2_ws/build/warehouse_robot_bringup' returned '1': PYTHONPATH=/home/manigandan/ros2_ws/build/warehouse_robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/manigandan/ros2_ws/install/warehouse_robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/manigandan/ros2_ws/build/warehouse_robot_bringup/build --no-deps symlink_data --force
